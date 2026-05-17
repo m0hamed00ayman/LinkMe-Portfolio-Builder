@@ -56,7 +56,7 @@ http://localhost/Link-Me
 
 - Portfolio Templates
 - Analytics System
-- Dark Mode
+- Light Mode
 - Custom Domains
 
 ## Author
